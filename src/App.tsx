@@ -104,9 +104,13 @@ export default function App() {
       {/* Top Header for main logged-in screens */}
       {isMainTab && (
         <Header
+          currentScreen={currentScreen}
           user={user}
           onNavigate={(screen) => setCurrentScreen(screen)}
           onOpenCoinShop={() => setIsCoinShopOpen(true)}
+          onOpenNotifications={() =>
+            showToast('لديك 3 حلقات جديدة بانتظارك الليلة في قائمتك!')
+          }
         />
       )}
 

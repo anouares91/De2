@@ -37,8 +37,11 @@ export const BottomNav: React.FC<BottomNavProps> = ({
   ];
 
   return (
-    <nav className="fixed bottom-0 inset-x-0 z-40 pb-safe bg-[#0b0d19]/92 backdrop-blur-xl border-t border-[#1f2233]/60 shadow-[0_-4px_24px_rgba(0,0,0,0.6)]">
-      <div className="max-w-md mx-auto flex justify-around items-center h-16 px-2">
+    <nav
+      aria-label="التنقل السفلي"
+      className="cinema-bottom-nav fixed bottom-0 inset-x-0 z-40 pb-safe bg-[#0b0d19]/92 backdrop-blur-xl border-t border-[#1f2233]/60 shadow-[0_-4px_24px_rgba(0,0,0,0.6)]"
+    >
+      <div className="max-w-lg mx-auto flex justify-around items-center h-16 px-2">
         {tabs.map((tab) => {
           const isActive = currentScreen === tab.id;
           return (

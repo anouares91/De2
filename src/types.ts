@@ -26,6 +26,7 @@ export interface DramaWork {
   durationRemainingMinutes?: number;
   posterUrl: string;
   backdropUrl?: string;
+  videoUrl?: string;
   synopsis: string;
   inWatchlist?: boolean;
   isDownloaded?: boolean;

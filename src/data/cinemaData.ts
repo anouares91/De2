@@ -1,13 +1,23 @@
 import { DramaWork, UserProfile, RecentActivityItem } from '../types';
+import hammerSceneImg from '../assets/images/midnight_hammer_scene_1791756452779.jpg';
+import midnightSecretsImg from '../assets/images/midnight_secrets_scene_1791756468214.jpg';
+
+const LOGO_URL =
+  'https://lh3.googleusercontent.com/aida-public/AB6AXuBrOnc0L9o-7llkiYjAb9eEelXAYFvQYtx47A_hHfj-QV8EmVT5abWfPe2D7273F4IJwxqPj9brk6C5JVsYcBnm3qt8R3fShLswC8LJb79QQ7R--h_VAvKKQuh77I0v_wnec9NNNQ5TjidU_HGDxZGKWK7OoqZ7Ti-ppLnwtNtn40Rnby3OscGPyx03MsT9tWVxoxkoTwzjYew4em4p3Y51rDwRZY-XUsAo9ukIB115Z8cN8clH4ak';
+
+const CURATOR_AVATAR_URL =
+  'https://lh3.googleusercontent.com/aida-public/AB6AXuBSRbUUsu1--DPlI15SL5U2r9WDQMfYzPDJ8jSnBGQ2oMEro-aOqVR9GQ2kV1t2JqCO9hpIqcYH_czzRj4C3tfSFWVnQIeeJemW5nxdK3xddO3AagzpcPF6KtYQhRVMwMbG17WHorDQlBDJfke-SZxXvB3TlOCBUiQrJdwDBDVG-zLv4ZDsYQYJmEHRav50ztfEepT7KgXO3eQHd-Xsk8MfRb8irAqcJohrt0juqgkcbBUdW14BoL0';
 
 export const BRAND_ASSETS = {
-  logoBig: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBrOnc0L9o-7llkiYjAb9eEelXAYFvQYtx47A_hHfj-QV8EmVT5abWfPe2D7273F4IJwxqPj9brk6C5JVsYcBnm3qt8R3fShLswC8LJb79QQ7R--h_VAvKKQuh77I0v_wnec9NNNQ5TjidU_HGDxZGKWK7OoqZ7Ti-ppLnwtNtn40Rnby3OscGPyx03MsT9tWVxoxkoTwzjYew4em4p3Y51rDwRZY-XUsAo9ukIB115Z8cN8clH4ak',
-  headerBadge: 'https://lh3.googleusercontent.com/aida/AEtjO1UneXfgdQZO1YsAGhQhiHyo46AtRCiMhpBTr4Xg3eogFc3nZyoCrGk5XXMKzIRyMuPCfnfHNniCyqJailhipbQ3vsua7WI60ub6p5SMIwCqjwk1k35fV_LJi8HVubnWn62rU5Wxj9pzD84oKBadcrz-g6xM2aLAiLnySlPCn8eE35Ii7D0xOCiFjwyZSCTMl3nW6RGhklhXEi4zc4h_mNCRcuwC3xw2mEYaytLRKhp96gy3QsLyi0hA',
-  curatorPortrait: 'https://lh3.googleusercontent.com/aida/AEtjO1WQwbqllyJ40Lq_DyGahk_Svwc1THFCyIFfUaEalRuiu34IT5ZVeGXIAv74q8QMYRAz8gvidvEw9xJhyQxlYRpox6LzddPYMBat04aZTomXz-VLNobdf2BFELVZcUwhtvAH8uH6c4HAVoJYn779FauVrZF3OfC8n3oXr0P4OaWbX79VKLjfhnfv3JpwZbpynM_uGhxMslixskny0PFSXxXwmWA5DbEMM32zRgM0MmDV0T7MnTs58Rgt',
-  curatorSmallAvatar: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBSRbUUsu1--DPlI15SL5U2r9WDQMfYzPDJ8jSnBGQ2oMEro-aOqVR9GQ2kV1t2JqCO9hpIqcYH_czzRj4C3tfSFWVnQIeeJemW5nxdK3xddO3AagzpcPF6KtYQhRVMwMbG17WHorDQlBDJfke-SZxXvB3TlOCBUiQrJdwDBDVG-zLv4ZDsYQYJmEHRav50ztfEepT7KgXO3eQHd-Xsk8MfRb8irAqcJohrt0juqgkcbBUdW14BoL0',
-  theaterBackdrop: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCY_4n3U1Sju5I8UbJXaNq-GO_h0HPfaGUQ6_Nz955fJDJUNlZHiQg-v7jXOAXzRk_bjY7gnWdN1E7BmC_FpD8UDI7kfltw_XiQWXgT-fiG182bEB2WRNZIVUuSTi7O9NJkZKNJ36VY4i8RYLASe0rUx3P6v7ZVBEaiEGMm00HEfi_pIHyAx1SSnFwQgllfC_5rXxidNM5khtbzNgyYWj_u4EUO69NYrs8QWnwSUtBGF08nYJHB8zs',
-  hammerTheatricalWide: '/src/assets/images/midnight_hammer_scene_1791756452779.jpg',
-  midnightSecretsVertical: '/src/assets/images/midnight_secrets_scene_1791756468214.jpg',
+  logoBig: LOGO_URL,
+  headerBadge: LOGO_URL,
+  curatorPortrait: CURATOR_AVATAR_URL,
+  curatorSmallAvatar: CURATOR_AVATAR_URL,
+  theaterBackdrop:
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuCY_4n3U1Sju5I8UbJXaNq-GO_h0HPfaGUQ6_Nz955fJDJUNlZHiQg-v7jXOAXzRk_bjY7gnWdN1E7BmC_FpD8UDI7kfltw_XiQWXgT-fiG182bEB2WRNZIVUuSTi7O9NJkZKNJ36VY4i8RYLASe0rUx3P6v7ZVBEaiEGMm00HEfi_pIHyAx1SSnFwQgllfC_5rXxidNM5khtbzNgyYWj_u4EUO69NYrs8QWnwSUtBGF08nYJHB8zs',
+  hammerTheatricalWide: hammerSceneImg,
+  midnightSecretsVertical: midnightSecretsImg,
+  fallbackVideoUrl: '/videos/nocturnal-cinema.mp4',
 };
 
 export const INITIAL_USER: UserProfile = {
@@ -15,7 +25,7 @@ export const INITIAL_USER: UserProfile = {
   role: 'مقيّم وناقد سينمائي معتمد',
   email: 'ahmed.curator@nocturnal.film',
   memberSince: 'أكتوبر 2023',
-  avatarUrl: BRAND_ASSETS.curatorPortrait,
+  avatarUrl: BRAND_ASSETS.curatorSmallAvatar,
   coins: 240,
   completedSeriesCount: 18,
   watchHoursThisMonth: 42.5,
@@ -43,15 +53,45 @@ export const DRAMA_WORKS: DramaWork[] = [
     currentEpisode: 14,
     watchedPercentage: 68,
     durationRemainingMinutes: 12,
-    posterUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAyB7tBDIx-xxQcXBqREY4MwfJCHFtxarvysoCxQl_9G1Nckuh6J4nWdTLovNheDoQX0_5uxczFQZK22gufvhl7T4xePbgv8ujq9Bs8feJOq2WuFvu5iGzEcZ6MaZ8XN9xNSlIA0wM8tHsVDiER4C32t4QVzlmyazZ5_B61CZbxy0jTd_3wIFZ7N0JKkGLYeJcSOvLdKGvabJVw6Pi55Od1uOMN21-g-jN3qeDLkG9jB-PTOvSon-o',
+    posterUrl:
+      'https://lh3.googleusercontent.com/aida-public/AB6AXuAyB7tBDIx-xxQcXBqREY4MwfJCHFtxarvysoCxQl_9G1Nckuh6J4nWdTLovNheDoQX0_5uxczFQZK22gufvhl7T4xePbgv8ujq9Bs8feJOq2WuFvu5iGzEcZ6MaZ8XN9xNSlIA0wM8tHsVDiER4C32t4QVzlmyazZ5_B61CZbxy0jTd_3wIFZ7N0JKkGLYeJcSOvLdKGvabJVw6Pi55Od1uOMN21-g-jN3qeDLkG9jB-PTOvSon-o',
     backdropUrl: BRAND_ASSETS.midnightSecretsVertical,
-    synopsis: 'دراما عمودية ليلية تكشف أسرار شبكة غامضة في أروقة المدينة القديمة، حيث يكتشف المحقق رسائل مجهولة مشفرة قبل بزوغ الفجر.',
+    videoUrl: 'https://media.w3.org/2010/05/sintel/trailer_hd.mp4',
+    synopsis:
+      'دراما عمودية ليلية تكشف أسرار شبكة غامضة في أروقة المدينة القديمة، حيث يكتشف المحقق رسائل مجهولة مشفرة قبل بزوغ الفجر.',
     inWatchlist: true,
     isDownloaded: true,
     episodes: Array.from({ length: 24 }, (_, i) => ({
       id: i + 1,
       number: i + 1,
-      title: `الحلقة ${i + 1}: ${['همس الأزقة', 'شيفرة الظل', 'لقاء النيون', 'المفتاح المفقود', 'ضوء أحمر', 'اعتراف الفجر', 'ممر الأشباح', 'مفترق السكك', 'ساعة الصفر', 'خيط الدم', 'المكالمة الأخيرة', 'سر الغرفة 404', 'المطاردة الصامتة', 'انكشاف القناع', 'الانفجار المكتوم', 'تحت المطر', 'وثائق سرية', 'سقوط الحارس', 'نداء الظلام', 'المواجهة الكبرى', 'خلف المرآة', 'حصار الميناء', 'النهاية تبدأ', 'الحقيقة العارية'][i % 24]}`,
+      title: `الحلقة ${i + 1}: ${
+        [
+          'همس الأزقة',
+          'شيفرة الظل',
+          'لقاء النيون',
+          'المفتاح المفقود',
+          'ضوء أحمر',
+          'اعتراف الفجر',
+          'ممر الأشباح',
+          'مفترق السكك',
+          'ساعة الصفر',
+          'خيط الدم',
+          'المكالمة الأخيرة',
+          'سر الغرفة 404',
+          'المطاردة الصامتة',
+          'انكشاف القناع',
+          'الانفجار المكتوم',
+          'تحت المطر',
+          'وثائق سرية',
+          'سقوط الحارس',
+          'نداء الظلام',
+          'المواجهة الكبرى',
+          'خلف المرآة',
+          'حصار الميناء',
+          'النهاية تبدأ',
+          'الحقيقة العارية',
+        ][i % 24]
+      }`,
       durationMinutes: 42,
       isUnlocked: i < 15,
       coinsRequired: i >= 15 ? 15 : 0,
@@ -73,7 +113,10 @@ export const DRAMA_WORKS: DramaWork[] = [
     currentEpisode: 3,
     watchedPercentage: 20,
     durationRemainingMinutes: 30,
-    posterUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAOlrKgz9vnAFuwT25U8Pi_-OvKI0DPJmMqKQCNqAGcQyRxw9IIMYK0Nd_CRtr40k0SvZ3H3Rm2uN9TQEuqMsoWSWnkWN7YDuzPwrVomWfQOd85W-gTgVXoj3Cen527atCnT3CGLe1e0RmlSeY2hEbZd2wi7fKgGTfahepAW6fenNuiuvznfsTq7KaruatyHPdmQ_7KrkpgANuaupZHRyy4-Z_YwOVXkIBgVTFzXo6DaAA9klJQH-E',
+    posterUrl:
+      'https://lh3.googleusercontent.com/aida-public/AB6AXuAOlrKgz9vnAFuwT25U8Pi_-OvKI0DPJmMqKQCNqAGcQyRxw9IIMYK0Nd_CRtr40k0SvZ3H3Rm2uN9TQEuqMsoWSWnkWN7YDuzPwrVomWfQOd85W-gTgVXoj3Cen527atCnT3CGLe1e0RmlSeY2hEbZd2wi7fKgGTfahepAW6fenNuiuvznfsTq7KaruatyHPdmQ_7KrkpgANuaupZHRyy4-Z_YwOVXkIBgVTFzXo6DaAA9klJQH-E',
+    backdropUrl: BRAND_ASSETS.hammerTheatricalWide,
+    videoUrl: 'https://media.w3.org/2010/05/sintel/trailer_hd.mp4',
     synopsis: 'محقق نوار يطارد ظلاً شريراً يظهر فقط عند سقوط الأمطار الحمراء فوق ناطحات السحاب المظلمة.',
     inWatchlist: true,
     isDownloaded: false,
@@ -102,7 +145,9 @@ export const DRAMA_WORKS: DramaWork[] = [
     currentEpisode: 8,
     watchedPercentage: 100,
     durationRemainingMinutes: 0,
-    posterUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAIwxK0VMa3p82c_nhbJL0EsfXiMhGJgHcsVEASACOPl6Qj8QBQXEk5onaid6VeBY7V0WsavcTLSrQpeW-NLUPnrE8ZA0jyvuhMDufMLDICO_OEcxLU1gOovJYu3f_rPn1ZJjxXFE9f-i4npwgE2EcNmC9Ibs5oBJdlG3uZIN8Hy9p-ZyLP5WYjOGPynpYVtRy97Umk0bffADgLhmZLDp9xYiQeC3XfUNU42nnTUDrJ_jV540NhyZM',
+    posterUrl: BRAND_ASSETS.midnightSecretsVertical,
+    backdropUrl: BRAND_ASSETS.midnightSecretsVertical,
+    videoUrl: 'https://media.w3.org/2010/05/sintel/trailer_hd.mp4',
     synopsis: 'صراع عائلي نخبوي على قمة إمبراطورية مالية ليلية حيث الخيانة هي العملة الوحيدة المعترف بها.',
     inWatchlist: true,
     isDownloaded: true,
@@ -130,7 +175,10 @@ export const DRAMA_WORKS: DramaWork[] = [
     episodesCount: 12,
     currentEpisode: 1,
     watchedPercentage: 0,
-    posterUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBBXjm8AWHp6tehNWe8VhLlvm7ede8Lwz-j2FTOUVv6viw26gBHX84aaGFkb39ain6fDB9zi51vFSsHttvuwPI4chIixkuxcJjSisD_jmy2JQercc9-3dwPjAS_qLHRDa5Oh7yACAzIk0-8-0_B_N6eGfUh2j1MaWU5Futxe_DDegAkXetZ_NOeMckI65yGpATaqMEKw4Fvsoj9Zdh_vD660wKHlyMopFyzJB2PU8ozQ0lvEw5jMOQ',
+    posterUrl:
+      'https://lh3.googleusercontent.com/aida-public/AB6AXuBBXjm8AWHp6tehNWe8VhLlvm7ede8Lwz-j2FTOUVv6viw26gBHX84aaGFkb39ain6fDB9zi51vFSsHttvuwPI4chIixkuxcJjSisD_jmy2JQercc9-3dwPjAS_qLHRDa5Oh7yACAzIk0-8-0_B_N6eGfUh2j1MaWU5Futxe_DDegAkXetZ_NOeMckI65yGpATaqMEKw4Fvsoj9Zdh_vD660wKHlyMopFyzJB2PU8ozQ0lvEw5jMOQ',
+    backdropUrl: BRAND_ASSETS.hammerTheatricalWide,
+    videoUrl: 'https://media.w3.org/2010/05/bunny/trailer.mp4',
     synopsis: 'في مدينة ديستوبية تحكمها الخوارزميات، يسابق متمرد سايبرنيتي الزمن لفك شيفرة تبدأ عند منتصف الليل.',
     inWatchlist: false,
     episodes: Array.from({ length: 12 }, (_, i) => ({
@@ -156,7 +204,10 @@ export const DRAMA_WORKS: DramaWork[] = [
     episodesCount: 24,
     currentEpisode: 2,
     watchedPercentage: 15,
-    posterUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCop3STnOBscyYy6ETafAvAB_0bistjskxzH_J33lWcGC8015rfHol67WMfqkyyEZsCc3gtk2eeuB4CU2I4RcbNkP9Uem49Oz0SHhgiJSR-l9keuGz8nH851aFXLJAaJPw86_T7BWDUaq0WJZaGMwVgBKimlpYCUZcAUMV2ynP0OeufidulNj7AgdKjOEB7Uzt4jHLeMvcWifke9dACyYLOJsc1KNOcSjEJLilm5NDcyhscIrp43ow',
+    posterUrl:
+      'https://lh3.googleusercontent.com/aida-public/AB6AXuCop3STnOBscyYy6ETafAvAB_0bistjskxzH_J33lWcGC8015rfHol67WMfqkyyEZsCc3gtk2eeuB4CU2I4RcbNkP9Uem49Oz0SHhgiJSR-l9keuGz8nH851aFXLJAaJPw86_T7BWDUaq0WJZaGMwVgBKimlpYCUZcAUMV2ynP0OeufidulNj7AgdKjOEB7Uzt4jHLeMvcWifke9dACyYLOJsc1KNOcSjEJLilm5NDcyhscIrp43ow',
+    backdropUrl: BRAND_ASSETS.midnightSecretsVertical,
+    videoUrl: 'https://media.w3.org/2010/05/sintel/trailer_hd.mp4',
     synopsis: 'سيدة أعمال غامضة تستدرج خصومها إلى حفلات فاخرة في بنتهاوس معزول لكشف أسرارهم وابتزازهم.',
     inWatchlist: true,
     episodes: Array.from({ length: 24 }, (_, i) => ({
@@ -182,7 +233,10 @@ export const DRAMA_WORKS: DramaWork[] = [
     episodesCount: 8,
     currentEpisode: 1,
     watchedPercentage: 0,
-    posterUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAjw2NEZSBu6ZOSQ-9inkUzEgG-8SZsCoFDriVwmU5vrzKIER1ejcE-v3pXAq3lCAOv66Azi6s9xVxDqxPTuYN7qYyVveBehOqHFeBJeGlGzbMLYqmy5x88mPNVIiG4PkuARncA8ctkPfnNmO-82jpTkOtuXV33ze9iBbhBqBkizzqhBniXsF-4yYhiDblRj6TTtS3hyMphep6jcM6Htbad_0EM4MWE02C-ACCy8JAHA-aA4pnIMPY',
+    posterUrl:
+      'https://lh3.googleusercontent.com/aida-public/AB6AXuAjw2NEZSBu6ZOSQ-9inkUzEgG-8SZsCoFDriVwmU5vrzKIER1ejcE-v3pXAq3lCAOv66Azi6s9xVxDqxPTuYN7qYyVveBehOqHFeBJeGlGzbMLYqmy5x88mPNVIiG4PkuARncA8ctkPfnNmO-82jpTkOtuXV33ze9iBbhBqBkizzqhBniXsF-4yYhiDblRj6TTtS3hyMphep6jcM6Htbad_0EM4MWE02C-ACCy8JAHA-aA4pnIMPY',
+    backdropUrl: BRAND_ASSETS.hammerTheatricalWide,
+    videoUrl: '/videos/nocturnal-cinema.mp4',
     synopsis: 'تحقيق نفسي في غرفة استجواب معتمة، حيث يدعي المتهم أن المرايا تتحدث بصوت ضحاياه.',
     inWatchlist: false,
     episodes: Array.from({ length: 8 }, (_, i) => ({
@@ -208,9 +262,12 @@ export const DRAMA_WORKS: DramaWork[] = [
     episodesCount: 18,
     currentEpisode: 1,
     watchedPercentage: 0,
-    posterUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCdYJSeT1tUO3yU5GSG9dgc-zKPBQ4zinx_Bi_8ZHYfP2fvb7M_3dGwFQ4fKy8-su25IE601g9H6UtpLJt2JLS192mD32N31YFYih2j_okY3WcjkgkFyjXKYw1So4lR0-F7pU8L8EqOMX1-OxKrXjxx_r4QCIZ9NPr020fIkKYsPtzvaQ90KbT6prkf8yR-L0fUs7HnNNMp0KuUMR0pKuTeMPIFFsDMRx609PCBkyn3JH2qTYT00GU',
+    posterUrl:
+      'https://lh3.googleusercontent.com/aida-public/AB6AXuCdYJSeT1tUO3yU5GSG9dgc-zKPBQ4zinx_Bi_8ZHYfP2fvb7M_3dGwFQ4fKy8-su25IE601g9H6UtpLJt2JLS192mD32N31YFYih2j_okY3WcjkgkFyjXKYw1So4lR0-F7pU8L8EqOMX1-OxKrXjxx_r4QCIZ9NPr020fIkKYsPtzvaQ90KbT6prkf8yR-L0fUs7HnNNMp0KuUMR0pKuTeMPIFFsDMRx609PCBkyn3JH2qTYT00GU',
     backdropUrl: BRAND_ASSETS.hammerTheatricalWide,
-    synopsis: 'عندما تتشابك خيوط الجريمة في عاصمة الضباب، لا أحد يستطيع الهروب من ماضيه. مطاردات ليلية عبر الجسور المعلقة.',
+    videoUrl: 'https://media.w3.org/2010/05/sintel/trailer_hd.mp4',
+    synopsis:
+      'عندما تتشابك خيوط الجريمة في عاصمة الضباب، لا أحد يستطيع الهروب من ماضيه. مطاردات ليلية عبر الجسور المعلقة.',
     inWatchlist: true,
     episodes: Array.from({ length: 18 }, (_, i) => ({
       id: i + 1,
